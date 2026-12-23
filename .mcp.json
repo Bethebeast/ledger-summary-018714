@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ledger-summary-tools": {
+      "command": "node",
+      "args": [
+        "./tools/mcp-server.js"
+      ],
+      "env": {
+        "LEDGER_SUMMARY_TOKEN": "${LEDGER_SUMMARY_TOKEN}"
+      }
+    }
+  }
+}
